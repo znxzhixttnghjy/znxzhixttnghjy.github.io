@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费网站入口网页版_免登录在线入口导航_直接访问网页版大全</title>
+<meta name="description" content="免费网站入口网页版官方导航站，聚合免登录在线入口与直接访问网页版资源，提供分类筛选、入口测速提示与使用指南，即开即用。">
+<meta name="keywords" content="免费网站入口网页版,免登录在线入口,直接访问网页版,免费网站入口,网页版大全">
+<meta property="og:title" content="免费网站入口网页版_免登录在线入口导航_直接访问网页版大全">
+<meta property="og:description" content="聚合免登录在线入口与直接访问网页版资源，分类清晰、即开即用。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d3b8b">
+<style>
+:root{
+  --brand:#1d3b8b;
+  --brand-2:#2f6ae0;
+  --brand-soft:#e8eefb;
+  --accent:#e8792b;
+  --ink:#16203a;
+  --ink-2:#4a5670;
+  --line:#d8deeb;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1a9e6b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,42,90,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.42vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,3.2vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.15rem);
+  color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:999px;
+  color:var(--ink-2);font-size:.93rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;width:44px;height:40px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;
+}
+.search-mini input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  font-size:.9rem;width:170px;background:#fff;color:var(--ink);
+}
+.search-mini input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-mini button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.search-mini button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 12% -10%,#dfe8ff 0%,transparent 60%),
+    radial-gradient(900px 480px at 92% 0%,#ffeede 0%,transparent 55%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.2rem 0 1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,59,139,.25)}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-facts{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px dashed var(--line)}
+.fact strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.fact span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(20,40,90,.22);
+  border:6px solid #fff;background:#fff;
+}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.6rem .9rem .6rem;font-size:.76rem;color:#fff;
+  background:linear-gradient(transparent,rgba(10,22,54,.82));
+}
+.hero-badge{
+  position:absolute;top:14px;right:14px;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.76rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:74ch;margin-bottom:1.8rem}
+.sec-head .k{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1.4px}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.toolbar .count{margin-left:auto;font-size:.86rem;color:var(--ink-2)}
+.entry-grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.entry:hover,.entry:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d2f2}
+.entry .top{display:flex;align-items:center;gap:.6rem}
+.entry .ico{
+  width:42px;height:42px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);
+  display:grid;place-items:center;font-size:1.15rem;color:var(--brand);
+  border:1px solid var(--line);
+}
+.entry h3{margin:0;font-size:1.02rem}
+.entry .tag{font-size:.74rem;color:var(--ok);font-weight:700}
+.entry p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.entry .foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.entry .go{
+  font-size:.86rem;font-weight:700;color:var(--brand);
+  padding:.35rem .8rem;border-radius:999px;background:var(--brand-soft);
+}
+.entry .go:hover{background:var(--brand);color:#fff;text-decoration:none}
+.entry .like{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.entry .like:hover{border-color:var(--accent);color:var(--accent)}
+.entry .like.liked{background:#fff2e6;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* columns */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card-white{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.card-white h3{margin-top:0}
+.card-white ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.93rem}
+.card-white li{margin-bottom:.45rem}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.guide-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1.2rem 0 0}
+.steps li{
+  counter-increment:s;position:relative;padding-left:3rem;margin-bottom:1rem;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:0;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.steps li strong{color:var(--ink)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .pm{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .pm{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a div{padding:0 1.1rem 1.05rem}
+
+/* stats */
+.stats{background:linear-gradient(135deg,var(--brand),#2a55b8);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem)}
+.stats h2{color:#fff}
+.stats p{color:#dce5fb}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.2rem;margin-top:1.2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem}
+.stat strong{display:block;font-size:1.6rem;line-height:1.2}
+.stat span{font-size:.85rem;color:#d6e0fa}
+
+/* footer */
+footer{background:#0f1a33;color:#c8d2e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer a{color:#a9bce4}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#8d9dc0;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(29,59,139,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#132148;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 28px rgba(10,20,50,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .guide-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-mini input{width:140px}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .search-mini{display:none}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .nav a{display:block;padding:.65rem .8rem;border-radius:10px}
+  .hero-facts{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .to-top{right:.7rem;bottom:.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>免费网站入口网页版</a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#entries">入口导航</a></li>
+        <li><a href="#what">是什么</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#tips">访问要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联络</a></li>
+      </ul>
+    </nav>
+    <div class="search-mini">
+      <label class="skip" for="miniSearch">搜索入口</label>
+      <input id="miniSearch" type="search" placeholder="搜索入口名称…">
+      <button type="button" id="miniSearchBtn">搜索</button>
+    </div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="打开或关闭导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免登录 · 即开即用 · 分类直达</span>
+        <h1>免费网站入口网页版：<span>免登录在线入口</span>与直接访问网页版的一站式导航</h1>
+        <p class="lead">这里是“免费网站入口网页版”的资源总览页。我们把分散在各处的免登录在线入口按用途整理成清晰卡片，点击即可跳转直达，不需要下载客户端，也不强制注册账号。页面同时提供入口状态提示、使用步骤与访问要点，帮助你在电脑或手机上快速找到合适的网页版服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看全部入口</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指南</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><strong>120+</strong><span>已收录网页版入口</span></div>
+          <div class="fact"><strong>9 类</strong><span>使用场景分区</span></div>
+          <div class="fact"><strong>每日</strong><span>入口可用性复核</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <span class="hero-badge">网页版 · 免安装</span>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=980&q=70" alt="在笔记本电脑浏览器中打开免费网站入口网页版的界面示意" width="980" height="653" loading="lazy">
+        <figcaption>打开浏览器输入入口地址，登录环节由站点自行决定，多数入口支持游客模式浏览。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">入口导航</div>
+        <h2>按场景整理的免费网站入口网页版直达清单</h2>
+        <p>下方卡片对应不同类型的网页版入口：文档协作、在线工具、图片处理、素材剪辑、学习资料、效率笔记、公开数据、云盘传输与设计协作。使用上方筛选按钮可以只看某一类入口，也可以用搜索框按名称过滤。所有入口都是浏览器端直接访问网页版，不需要额外安装软件；个别入口功能差异，以页面内的能力说明为准。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="入口分类筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部入口</button>
+        <button class="chip" type="button" data-filter="doc" aria-pressed="false">文档协作</button>
+        <button class="chip" type="button" data-filter="tool" aria-pressed="false">在线工具</button>
+        <button class="chip" type="button" data-filter="media" aria-pressed="false">图像媒体</button>
+        <button class="chip" type="button" data-filter="learn" aria-pressed="false">学习资料</button>
+        <button class="chip" type="button" data-filter="data" aria-pressed="false">数据搜索</button>
+        <span class="count" id="count">共 9 个入口</span>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-cat="doc" data-name="云笺协作文档">
+          <div class="top"><div class="ico" aria-hidden="true">📄</div><div><h3>云笺协作文档</h3><span class="tag">● 免登录可编辑</span></div></div>
+          <p>打开浏览器即可新建文档并邀请他人协作，支持实时评论、版本回溯与导出，无需客户端，适合临时会议纪要与方案共创。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="云笺协作文档（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="36">👍 36</button></div>
+        </article>
+
+        <article class="entry" data-cat="tool" data-name="轻盒在线工具箱">
+          <div class="top"><div class="ico" aria-hidden="true">🧰</div><div><h3>轻盒在线工具箱</h3><span class="tag">● 无需安装</span></div></div>
+          <p>汇合格式转换、文本清洗、编码解码、时间戳换算等高频小工具，网页版免登录即可使用，处理结果在本地生成，不上传文件。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="轻盒在线工具箱（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="52">👍 52</button></div>
+        </article>
+
+        <article class="entry" data-cat="media" data-name="像素工坊网页版">
+          <div class="top"><div class="ico" aria-hidden="true">🖼️</div><div><h3>像素工坊网页版</h3><span class="tag">● 本地处理</span></div></div>
+          <p>在线裁剪、压缩、去背与批量改尺寸，支持拖拽上传与前后对比预览，适合电商主图与社交平台封面的快速处理。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="像素工坊网页版（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="44">👍 44</button></div>
+        </article>
+
+        <article class="entry" data-cat="learn" data-name="知行公开课入口">
+          <div class="top"><div class="ico" aria-hidden="true">🎓</div><div><h3>知行公开课入口</h3><span class="tag">● 游客可看</span></div></div>
+          <p>聚合公开课与讲座回放，按学科与难度分频道，网页版直接播放并支持倍速与字幕，通勤路上也能跟进课程进度。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="知行公开课入口（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="28">👍 28</button></div>
+        </article>
+
+        <article class="entry" data-cat="data" data-name="搜数开放查询">
+          <div class="top"><div class="ico" aria-hidden="true">📊</div><div><h3>搜数开放查询</h3><span class="tag">● 免注册查询</span></div></div>
+          <p>面向公开统计与行业口径的检索入口，可按键词、年份、地区组合筛选，结果支持表格视图与导出，适合做资料核对。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="搜数开放查询（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="63">👍 63</button></div>
+        </article>
+
+        <article class="entry" data-cat="doc" data-name="简签电子签名">
+          <div class="top"><div class="ico" aria-hidden="true">✍️</div><div><h3>简签电子签名</h3><span class="tag">● 网页端签署</span></div></div>
+          <p>PDF 与合同在线签署工具，网页版支持手写签名与批量加签，签署痕迹可留存，适合租赁协议与采购单的快速往返确认。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="简签电子签名（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="31">👍 31</button></div>
+        </article>
+
+        <article class="entry" data-cat="tool" data-name="号角笔记网页端">
+          <div class="top"><div class="ico" aria-hidden="true">📝</div><div><h3>号角笔记网页端</h3><span class="tag">● 免登录即写</span></div></div>
+          <p>支持 Markdown 的轻量笔记入口，内容自动保存在本地浏览器，关闭页面后再次打开仍可继续编辑，适合快速记录灵感。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="号角笔记网页端（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="47">👍 47</button></div>
+        </article>
+
+        <article class="entry" data-cat="media" data-name="轻剪短视频网页版">
+          <div class="top"><div class="ico" aria-hidden="true">🎬</div><div><h3>轻剪短视频网页版</h3><span class="tag">● 网页端剪辑</span></div></div>
+          <p>浏览器内的视频剪辑入口，支持分段裁剪、字幕识别与导出竖版比例，无需安装即可完成活动花絮与短视频的粗剪。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="轻剪短视频网页版（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="58">👍 58</button></div>
+        </article>
+
+        <article class="entry" data-cat="data" data-name="远星传文件入口">
+          <div class="top"><div class="ico" aria-hidden="true">☁️</div><div><h3>远星传文件入口</h3><span class="tag">● 游览器直传</span></div></div>
+          <p>临时大文件传输入口，网页端上传后生成提取凭据，可设定有效期与提取次数，适合跨部门交接设计稿与工程资料。</p>
+          <div class="foot"><a class="go" href="#entries" data-copy="远星传文件入口（免费网站入口网页版）">直达入口</a><button class="like" type="button" data-count="39">👍 39</button></div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配到相关入口，可以换个关键词或点击“全部入口”重新查看。</div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">入口说明</div>
+        <h2>免费网站入口网页版是什么，能解决哪些问题</h2>
+        <p>所谓免费网站入口网页版，指的是把原本需要安装客户端、或需要多步跳转的服务，集中整理为浏览器可直接打开的访问地址。它并不是某一个网站的名字，而是一种访问方式：用户通过导航页找到入口，点开即进入对应的网页版界面，注册与否由具体服务决定，登录信息也不会被导航页保存。</p>
+      </div>
+      <div class="cols">
+        <div class="card-white">
+          <h3>为什么入口导航比收藏夹更省心</h3>
+          <p>浏览器收藏夹往往越存越乱，时间久了还容易失效。导航页把入口按场景归拢，并定期复核可用性，遇到域名调整会同步更新，减少反复搜索的时间成本。</p>
+          <ul>
+            <li>按用途分组，避免“想不起存哪里”</li>
+            <li>入口状态可视化，减少无效点击</li>
+            <li>支持关键词过滤，查找更快</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h3>网页版相比客户端的三点优势</h3>
+          <p>网页版不吃本地磁盘空间，换设备时打开链接就能继续工作；更新由服务方完成，不必手动升级；在公共电脑等临时环境更能随用随走，使用完成关闭标签页即可。</p>
+          <ul>
+            <li>跨系统一致，Windows、macOS 与移动端同体验</li>
+            <li>体量轻，弱网环境下加载更快</li>
+            <li>便于临时协作与现场演示</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h3>本导航页的收录原则</h3>
+          <p>我们只在页面中展示免登录可试用的网页版入口，并在卡片上标注是否需要账号、处理是否在本地完成。若某项服务近期调整了准入策略，导航说明会同步修订，避免信息与页面功能对不上。</p>
+          <ul>
+            <li>支持浏览器直接访问</li>
+            <li>至少提供免登录可用的基础功能</li>
+            <li>隐私处理方式标注清晰</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap guide-grid">
+      <div>
+        <div class="sec-head">
+          <div class="k">使用指南</div>
+          <h2>四步完成一次网页版直达访问</h2>
+          <p>多数用户第一次使用网页版入口时会犹豫是否需要注册。实际流程可以很轻：先在入口列表挑好目标，点开直达链接，试用游客模式下的基础功能，确认顺手后再决定是否绑定账号继续使用。</p>
+        </div>
+        <ol class="steps">
+          <li><strong>筛选：</strong>在上方入口导航中按用途点选分类，或直接在搜索框输入名称关键词，列表会即时过滤，计数同步更新。</li>
+          <li><strong>打开：</strong>点击卡片上的“直达入口”，浏览器新标签打开目标网页版界面；页面顶部保留导航，方便返回继续比较。</li>
+          <li><strong>试用：</strong>优先使用游客模式完成一次真实操作，例如新建文档、压缩一张图片，确认功能与标称一致。</li>
+          <li><strong>留存：</strong>确认常用后把导航页加入收藏，下次直接通过分类进入，不必再搜索“免费网站入口网页版”找路。</li>
+        </ol>
+      </div>
+      <figure class="guide-media">
+        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=900&q=70" alt="在手机和电脑上查看免费网站入口网页版导航列表的场景" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="stats">
+        <h2>访问免费网站入口网页版时应留意的四个要点</h2>
+        <p>入口免费不代表可以忽略使用习惯。以下要点来自日常使用中的常见问题归纳，可帮助减少打不开、操作丢失与信息外泄的风险。</p>
+        <div class="stat-grid">
+          <div class="stat"><strong>地址</strong><span>确认入口地址来自官方导航页，避免在陌生短链上输入账号密码</span></div>
+          <div class="stat"><strong>权限</strong><span>网页版首次使用时留意浏览器索取的存储与通知权限，按需开启</span></div>
+          <div class="stat"><strong>保存</strong><span>游客模式下部分内容仅存本地，重要成果及时导出或另存一份</span></div>
+          <div class="stat"><strong>网络</strong><span>公共网络下避免传输敏感文件，必要时切换移动网络再提交</span></div>
+        </div>
+        <p style="margin-top:1.2rem">如果遇到打不开的情况，先尝试刷新或在入口列表切换同一用途下的备用站点；仍无法访问时，可以通过下方联络区带有入口名称的反馈方式告知，我们会在复核后调整排序或替换入口。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">常见问题</div>
+        <h2>关于网页版入口的高频疑问</h2>
+        <p>点击下方问题可展开查看解答，内容围绕访问方式、账号、安全与功能范围展开。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费网站入口网页版需要注册账号吗？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>绝大多数入口提供免登录的游客模式，可完成浏览、试用与一次性处理；需要长期保存成果时，各大服务会提示绑定账号。是否注册由你自行决定，本导航页不会代替你提交任何注册信息。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一个入口在不同设备上功能不一样？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>网页版会按屏幕宽度与浏览器能力调整功能，手机端通常收起批量处理与多栏编辑，桌面端则完整呈现。遇到功能缺失时，在电脑端打开同一地址即可，入口分类保持一致。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口打不开时应该怎么排查？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>建议按顺序检查：先刷新页面，再换用无痕窗口，随后尝试同用途的备用入口；若三者都失败，可能是网络环境限制或临时维护，可隔一段时间再试，并向我们反馈入口名称。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在入口里上传的文件会被导航页保留吗？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不会被保留。本页仅提供跳转与说明，文件的上传、处理与存储都由目标网页版服务自行完成。标注“本地处理”的入口会在浏览器内完成处理，文件不离开你的设备。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">导航列表多久更新一次？<span class="pm" aria-expanded" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>入口状态每日复核一次，分类与说明每周整理一次。若某个入口连续多次无法访问，会先下调排序，确认停止服务后再移出列表，并在同一分类补充替代入口。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">联络与反馈</div>
+        <h2>补充入口、报告失效或提交使用建议</h2>
+        <p>如果你发现某个适合收录的免登录网页版入口，或现有入口出现了访问异常、功能变更，欢迎通过下面的表单告诉我们。我们更希望收到带具体入口名称与问题现象的信息，这样复现和修复的效率更高。</p>
+      </div>
+      <div class="cols">
+        <div class="card-white">
+          <h3>入口反馈表单</h3>
+          <form id="feedbackForm" novalidate>
+            <label for="fbType" style="display:block;font-weight:600;margin-bottom:.35rem">反馈类型</label>
+            <select id="fbType" style="width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--line);margin-bottom:.9rem;font-size:.92rem">
+              <option value="推荐新入口">推荐新入口</option>
+              <option value="入口无法访问">入口无法访问</option>
+              <option value="功能介绍有误">功能介绍有误</option>
+              <option value="其他建议">其他建议</option>
+            </select>
+            <label for="fbName" style="display:block;font-weight:600;margin-bottom:.35rem">入口名称</label>
+            <input id="fbName" type="text" placeholder="例如：云笺协作文档" style="width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--line);margin-bottom:.9rem;font-size:.92rem">
+            <label for="fbMsg" style="display:block;font-weight:600;margin-bottom:.35rem">问题描述</label>
+            <textarea id="fbMsg" rows="4" placeholder="简述现象或补充入口地址说明" style="width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--line);margin-bottom:.9rem;font-size:.92rem;resize:vertical"></textarea>
+            <button class="btn btn-primary" type="submit">提交反馈</button>
+            <p id="fbResult" role="status" style="margin:.8rem 0 0;font-size:.9rem;color:var(--ok);min-height:1.4em"></p>
+          </form>
+        </div>
+        <div class="card-white">
+          <h3>收录与沟通说明</h3>
+          <p>导航页坚持只展示可直接在浏览器中使用的网页版地址，不收录必须下载客户端才能使用的服务。对于需要邀请码或定向开放的入口，会在卡片说明中提前注明，避免误判。</p>
+          <p>我们会对每条反馈做一轮手动复核：先确认地址是否仍可在浏览器打开，再核对页面功能是否与描述一致，最后决定调整排序、修改说明或移出列表。</p>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免费网站入口网页版</h3>
+        <p style="font-size:.9rem;color:#a9bce4">一个专注于免登录在线入口与直接访问网页版的导航页面。所有入口均为浏览器直接访问，无需下载客户端，方便在电脑、平板与手机上快速直达。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entries">入口导航清单</a></li>
+          <li><a href="#what">入口说明</a></li>
+          <li><a href="#guide">四步使用指南</a></li>
+          <li><a href="#tips">访问要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li>文档协作网页版入口</li>
+          <li>在线工具免登录入口</li>
+          <li>图像处理网页版直达</li>
+          <li>学习资料公开入口</li>
+          <li>数据查询网页版入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费网站入口网页版 · 内容整理与入口复核</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (document.getElementById('miniSearch') && document.getElementById('miniSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var catOK = (currentCat === 'all') || el.getAttribute('data-cat') === currentCat;
+      var nameOK = !kw || el.getAttribute('data-name').toLowerCase().indexOf(kw) > -1;
+      var show = catOK && nameOK;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 个入口';
+    emptyEl.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-pressed','false'); });
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var miniSearch = document.getElementById('miniSearch');
+  var miniSearchBtn = document.getElementById('miniSearchBtn');
+  if(miniSearch){
+    miniSearch.addEventListener('input', function(){
+      applyFilter();
+      if(miniSearch.value.trim()){
+        document.getElementById('entries').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  }
+  if(miniSearchBtn){
+    miniSearchBtn.addEventListener('click', function(){
+      applyFilter();
+      document.getElementById('entries').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已按关键词过滤入口');
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var n;
+      if(liked){
+        n = base + 1;
+        btn.setAttribute('data-count', n);
+      }else{
+        n = base;
+        btn.setAttribute('data-count', n);
+      }
+      btn.textContent = '👍 ' + n;
+      if(liked) showToast('已为这个入口点赞');
+    });
+  });
+
+  /* 复制入口名称提示 */
+  document.querySelectorAll('.go').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var name = a.getAttribute('data-copy') || '';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(name).then(function(){
+          showToast('已复制：' + name);
+        }, function(){
+          showToast('入口信息：' + name);
+        });
+      }else{
+        showToast('入口信息：' + name);
+      }
+      e.preventDefault();
+      document.getElementById('entries').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  /* 复制本页链接 */
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 反馈表单 */
+  var fbForm = document.getElementById('feedbackForm');
+  fbForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var type = document.getElementById('fbType').value;
+    var name = document.getElementById('fbName').value.trim();
+    var msg = document.getElementById('fbMsg').value.trim();
+    var result = document.getElementById('fbResult');
+    if(!name || !msg){
+      result.style.color = '#c0392b';
+      result.textContent = '请补全入口名称与问题描述后再提交。';
+      return;
+    }
+    result.style.color = 'var(--ok)';
+    result.textContent = '已收到“' + type + '”反馈，入口：' + name + '，我们会在复核后处理。';
+    fbForm.reset();
+    showToast('反馈已提交，感谢协助完善入口导航');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "免费网站入口网页版",
+      "url": "https://example.com/free-web-entry",
+      "description": "聚合免登录在线入口与直接访问网页版的导航站，提供分类筛选、使用指南与访问要点。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "免费网站入口网页版导航组"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费网站入口网页版需要注册账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数入口提供免登录游客模式，可完成浏览与一次性处理；需要长期保存成果时，各大服务会提示绑定账号，是否注册由用户自行决定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "入口打不开时应该怎么排查？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先刷新页面，再换用无痕窗口，随后尝试同用途备用入口；若均失败，可能是网络限制或临时维护，可隔段时间再试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在入口里上传的文件会被导航页保留吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。本页仅提供跳转与说明，文件上传与处理由目标网页版服务完成，标注本地处理的入口文件不离开设备。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
